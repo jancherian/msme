@@ -1,0 +1,301 @@
+MSME_ID,Sector,Years_of_Operation,Ownership_Type,Category,Location_Type,Annual_Revenue,Revenue_Growth_Rate,Profit_Margin,Debt_Outstanding,Loan_to_Revenue_Ratio,Number_of_Employees,Capacity_Utilization,Export_Percentage,Technology_Level,GST_Compliance_Score,Inspection_Score,Documentation_Readiness_Score,Growth_Category
+M001,Food Processing,5,Pvt Ltd,Micro,Urban,1903000,3.01,10.13,157800,0.08,13,69.43,33.54,2,71,60,73,Low
+M002,IT Services,24,Pvt Ltd,Small,Urban,21952000,17.88,33.59,1305800,0.06,62,56.88,7.78,2,38,99,69,High
+M003,Textile,17,Proprietorship,Medium,Rural,27846000,26.2,23.56,550200,0.02,120,100.0,15.08,3,34,61,83,High
+M004,IT Services,14,Proprietorship,Small,Urban,17577000,19.81,21.41,2281400,0.13,30,78.95,7.1,3,68,58,77,High
+M005,IT Services,21,Pvt Ltd,Micro,Rural,5444000,14.75,15.79,128400,0.02,16,69.48,2.12,2,86,77,57,Moderate
+M006,Retail,3,Partnership,Medium,Semi-Urban,19502000,25.12,23.44,906200,0.05,152,51.17,15.44,3,27,51,74,High
+M007,Textile,1,Proprietorship,Small,Rural,7563000,-5.0,27.74,329000,0.04,73,84.68,4.56,2,85,12,74,Low
+M008,Textile,20,Pvt Ltd,Micro,Rural,4531000,19.48,10.21,592300,0.13,19,29.0,10.18,2,85,10,79,Moderate
+M009,Textile,21,Proprietorship,Micro,Rural,3111000,5.94,12.02,313900,0.1,3,95.62,2.09,2,50,13,75,Moderate
+M010,IT Services,23,Partnership,Small,Urban,24152000,-2.45,19.78,2886200,0.12,20,59.55,11.26,3,27,100,100,Low
+M011,Food Processing,1,Proprietorship,Small,Rural,12564000,19.11,7.03,472000,0.04,74,37.2,18.96,2,28,57,29,Moderate
+M012,Textile,3,Partnership,Small,Semi-Urban,8489000,27.08,11.48,795700,0.09,28,60.08,8.26,2,78,77,47,Moderate
+M013,IT Services,18,Proprietorship,Medium,Semi-Urban,43104000,17.52,21.85,3696700,0.09,109,47.53,22.81,4,100,73,100,High
+M014,Retail,25,Proprietorship,Small,Semi-Urban,13783000,23.72,29.48,1721800,0.12,18,82.43,14.53,2,100,36,51,High
+M015,Food Processing,10,Proprietorship,Micro,Rural,5119000,28.92,21.63,695700,0.14,4,95.02,20.06,1,62,38,16,High
+M016,Retail,22,Partnership,Micro,Rural,1431000,25.36,20.2,2600,0.0,15,87.71,4.32,2,13,80,53,High
+M017,Food Processing,3,Partnership,Micro,Rural,3266000,28.9,27.14,330200,0.1,9,31.95,12.57,2,14,65,13,High
+M018,IT Services,8,Partnership,Small,Semi-Urban,12547000,21.41,19.12,97600,0.01,73,37.07,36.34,2,83,100,30,Moderate
+M019,Manufacturing,14,Pvt Ltd,Micro,Semi-Urban,4313000,13.42,22.74,355100,0.08,12,87.42,14.36,2,22,71,100,Moderate
+M020,Food Processing,24,Proprietorship,Small,Semi-Urban,22507000,-0.43,21.45,971100,0.04,52,100.0,13.46,3,53,74,72,Low
+M021,Retail,18,Proprietorship,Small,Urban,7958000,10.79,22.22,366200,0.05,67,61.25,12.32,2,55,67,35,Moderate
+M022,IT Services,15,Pvt Ltd,Medium,Urban,28898000,8.18,17.94,1530000,0.05,142,76.07,22.11,3,28,100,100,Moderate
+M023,Food Processing,22,Proprietorship,Micro,Urban,1239000,33.89,0.0,115500,0.09,18,46.08,9.81,2,25,79,97,Moderate
+M024,Manufacturing,23,Pvt Ltd,Small,Urban,21560000,13.68,20.95,1080300,0.05,36,100.0,6.61,3,60,19,62,Moderate
+M025,Manufacturing,2,Proprietorship,Micro,Urban,4976000,14.01,33.2,546900,0.11,3,74.31,3.62,2,32,57,30,Moderate
+M026,Textile,10,Pvt Ltd,Small,Urban,20077000,20.71,31.26,1218300,0.06,76,54.26,22.63,2,31,84,100,High
+M027,Textile,2,Proprietorship,Micro,Urban,4389000,13.12,28.51,45000,0.01,17,46.29,4.46,2,76,78,75,Moderate
+M028,Retail,17,Pvt Ltd,Micro,Urban,3025000,29.41,30.94,355600,0.12,5,92.92,14.02,2,83,23,71,High
+M029,Food Processing,8,Partnership,Small,Rural,18008000,8.64,22.47,771900,0.04,46,31.13,10.03,3,41,100,100,Moderate
+M030,Food Processing,1,Pvt Ltd,Micro,Semi-Urban,4419000,14.63,20.83,286900,0.06,10,48.22,8.67,2,81,99,72,Moderate
+M031,Textile,9,Proprietorship,Micro,Urban,2528000,4.96,12.3,259900,0.1,6,65.69,1.42,2,40,25,30,Low
+M032,Food Processing,11,Partnership,Small,Semi-Urban,11151000,0.57,17.05,556100,0.05,73,38.04,5.31,2,60,97,78,Low
+M033,Food Processing,22,Pvt Ltd,Small,Urban,7521000,7.07,25.64,63800,0.01,63,31.52,33.73,2,92,15,36,Moderate
+M034,Manufacturing,16,Partnership,Small,Rural,17658000,14.44,33.55,990400,0.06,73,95.06,27.36,2,90,19,90,Moderate
+M035,Textile,7,Partnership,Small,Rural,9630000,9.23,18.51,1364300,0.14,45,96.88,13.42,2,89,20,69,Moderate
+M036,IT Services,10,Partnership,Small,Urban,21936000,8.57,17.87,2111600,0.1,76,98.13,12.71,2,33,23,26,Moderate
+M037,Textile,23,Partnership,Micro,Semi-Urban,6189000,-1.09,19.22,623400,0.1,6,95.3,13.08,2,12,89,56,Low
+M038,IT Services,3,Partnership,Micro,Rural,1414000,11.37,24.27,134100,0.09,13,64.97,10.02,1,90,6,35,Moderate
+M039,Manufacturing,18,Partnership,Micro,Rural,4035000,-2.42,4.34,120400,0.03,8,87.17,9.58,2,42,30,36,Low
+M040,Retail,25,Pvt Ltd,Medium,Semi-Urban,17191000,22.34,0.0,1078700,0.06,145,60.3,5.74,2,44,24,74,Moderate
+M041,Food Processing,24,Proprietorship,Small,Semi-Urban,24069000,16.66,17.29,2711200,0.11,18,86.74,17.22,3,94,48,52,Moderate
+M042,Manufacturing,13,Proprietorship,Micro,Urban,857000,-2.46,5.94,13000,0.02,18,99.51,14.87,2,84,9,78,Low
+M043,Food Processing,7,Pvt Ltd,Micro,Rural,5260000,9.73,13.95,219200,0.04,17,40.94,52.84,2,90,70,11,Moderate
+M044,Retail,25,Pvt Ltd,Medium,Urban,50000000,12.48,26.52,2072400,0.04,182,79.19,15.11,5,76,53,100,Moderate
+M045,Retail,4,Partnership,Micro,Rural,1317000,15.38,13.7,85300,0.06,5,59.07,13.46,1,86,86,81,Moderate
+M046,Manufacturing,13,Partnership,Small,Semi-Urban,13344000,27.52,35.17,1962300,0.15,34,38.46,12.46,2,16,92,78,High
+M047,Retail,20,Proprietorship,Small,Semi-Urban,12124000,-4.83,23.67,122800,0.01,68,33.22,9.3,3,15,10,59,Low
+M048,IT Services,1,Proprietorship,Small,Semi-Urban,5554000,14.02,22.09,432100,0.08,50,89.42,3.0,2,67,93,99,Moderate
+M049,Retail,8,Partnership,Micro,Urban,1919000,10.69,24.58,51600,0.03,13,99.15,5.8,2,7,4,31,Moderate
+M050,Food Processing,14,Proprietorship,Medium,Urban,42373000,25.49,15.08,5000000,0.12,52,76.1,17.08,4,70,57,37,Moderate
+M051,Food Processing,16,Partnership,Medium,Urban,50000000,22.13,38.39,849800,0.02,186,55.01,18.61,4,100,43,85,High
+M052,Food Processing,14,Proprietorship,Small,Urban,6188000,5.45,18.46,374600,0.06,38,28.66,14.95,2,39,38,8,Moderate
+M053,Food Processing,12,Pvt Ltd,Small,Rural,22163000,12.34,29.12,2453100,0.11,72,100.0,18.69,2,37,69,100,Moderate
+M054,IT Services,19,Pvt Ltd,Medium,Urban,26141000,8.21,12.5,2762700,0.11,136,71.71,16.72,4,51,100,42,Moderate
+M055,Textile,23,Partnership,Small,Urban,24779000,26.71,7.4,1571200,0.06,60,59.44,35.33,3,68,53,99,Moderate
+M056,Manufacturing,15,Partnership,Micro,Rural,1087000,12.37,26.37,56500,0.05,9,58.65,4.59,1,48,71,78,Moderate
+M057,Food Processing,2,Proprietorship,Small,Rural,8500000,32.35,23.44,507000,0.06,73,50.16,5.31,2,85,25,28,High
+M058,Retail,2,Pvt Ltd,Small,Rural,11883000,13.28,11.34,471100,0.04,73,65.72,14.2,2,85,84,72,Moderate
+M059,Food Processing,23,Partnership,Micro,Rural,4278000,5.58,10.13,131800,0.03,13,91.09,3.46,2,49,26,8,Moderate
+M060,Retail,22,Proprietorship,Small,Urban,6063000,-2.19,30.44,439300,0.07,53,70.71,5.57,1,89,19,53,Low
+M061,Retail,19,Pvt Ltd,Medium,Urban,34371000,-0.54,12.97,1384500,0.04,174,94.8,12.84,3,42,46,30,Low
+M062,Food Processing,25,Pvt Ltd,Medium,Rural,50000000,4.16,44.43,2156000,0.04,118,77.17,15.72,4,70,58,100,Low
+M063,IT Services,22,Pvt Ltd,Micro,Semi-Urban,3752000,15.25,9.72,369600,0.1,16,81.11,18.66,2,86,54,100,Moderate
+M064,Retail,22,Partnership,Micro,Urban,5504000,17.95,25.46,799600,0.15,17,76.35,4.55,2,42,88,26,High
+M065,Retail,17,Partnership,Medium,Rural,13659000,-1.64,17.43,1236800,0.09,79,37.16,10.47,3,100,18,32,Low
+M066,Food Processing,20,Proprietorship,Small,Urban,5013000,21.73,25.01,57900,0.01,44,68.55,1.91,2,51,74,79,High
+M067,Retail,10,Pvt Ltd,Micro,Urban,1592000,7.4,12.85,18000,0.01,19,41.36,12.46,2,80,66,26,Moderate
+M068,Retail,6,Pvt Ltd,Medium,Semi-Urban,16691000,16.12,19.69,2382000,0.14,74,93.62,8.99,3,55,100,100,Moderate
+M069,Food Processing,15,Proprietorship,Medium,Semi-Urban,36930000,34.03,25.79,1646800,0.04,123,74.74,24.72,4,75,53,88,High
+M070,Food Processing,22,Proprietorship,Small,Semi-Urban,25170000,24.98,13.0,347600,0.01,35,100.0,12.85,3,60,65,56,Moderate
+M071,Manufacturing,11,Proprietorship,Small,Urban,4508000,10.02,26.29,405100,0.09,69,29.86,3.49,2,75,96,86,Moderate
+M072,IT Services,5,Pvt Ltd,Micro,Rural,740000,3.19,12.99,69200,0.09,16,82.77,7.38,1,55,66,49,Low
+M073,IT Services,1,Pvt Ltd,Micro,Urban,2344000,-5.0,16.16,228000,0.1,4,75.14,2.06,2,96,40,93,Low
+M074,Retail,8,Proprietorship,Micro,Urban,5125000,5.61,9.06,205600,0.04,7,84.2,7.31,2,29,17,97,Moderate
+M075,IT Services,21,Partnership,Small,Rural,6784000,10.96,0.0,15400,0.0,67,48.34,5.82,2,16,31,22,Moderate
+M076,Retail,12,Proprietorship,Micro,Rural,2958000,2.58,16.66,428200,0.14,2,60.95,25.15,2,41,60,2,Low
+M077,Manufacturing,12,Pvt Ltd,Micro,Rural,347000,10.72,42.17,13100,0.04,14,83.84,0.69,1,61,71,98,Moderate
+M078,Food Processing,5,Pvt Ltd,Micro,Rural,876000,12.89,26.0,88800,0.1,15,39.02,12.07,1,86,13,91,Moderate
+M079,Food Processing,7,Pvt Ltd,Small,Semi-Urban,16007000,12.3,20.99,1696700,0.11,71,47.0,6.79,2,48,72,18,Moderate
+M080,Food Processing,4,Partnership,Medium,Semi-Urban,21386000,8.91,19.63,1956800,0.09,148,76.02,10.24,3,84,72,100,Moderate
+M081,IT Services,6,Proprietorship,Micro,Urban,133000,13.69,18.22,6200,0.05,8,61.89,5.37,1,35,51,45,Moderate
+M082,Manufacturing,13,Proprietorship,Micro,Semi-Urban,5507000,17.28,24.55,223900,0.04,11,45.6,25.48,2,66,73,30,High
+M083,IT Services,20,Proprietorship,Small,Urban,20878000,4.42,10.35,1871700,0.09,15,55.49,9.02,2,100,100,100,Low
+M084,IT Services,15,Pvt Ltd,Micro,Urban,5136000,26.91,30.15,667200,0.13,16,45.04,2.46,1,27,36,23,High
+M085,Manufacturing,3,Pvt Ltd,Micro,Semi-Urban,2412000,11.38,25.61,342500,0.14,16,83.0,4.52,2,42,90,96,Moderate
+M086,Manufacturing,23,Pvt Ltd,Micro,Semi-Urban,3351000,12.7,25.83,53200,0.02,5,73.96,2.07,2,100,18,23,Moderate
+M087,Manufacturing,8,Pvt Ltd,Micro,Urban,2735000,19.5,22.91,63500,0.02,7,88.05,2.16,1,89,19,63,High
+M088,Manufacturing,20,Partnership,Micro,Urban,4176000,14.98,19.01,591800,0.14,6,100.0,9.75,2,60,29,25,Moderate
+M089,Food Processing,16,Pvt Ltd,Micro,Semi-Urban,935000,21.66,24.89,103300,0.11,13,58.38,0.87,2,52,12,55,High
+M090,Textile,13,Pvt Ltd,Micro,Urban,285000,14.9,23.95,37700,0.13,2,25.42,0.36,1,28,23,68,Moderate
+M091,Textile,18,Pvt Ltd,Medium,Rural,17710000,8.7,17.98,538300,0.03,103,33.72,17.82,2,67,24,33,Moderate
+M092,Manufacturing,10,Proprietorship,Micro,Semi-Urban,3979000,16.23,13.04,350700,0.09,2,45.81,5.65,2,88,85,55,Moderate
+M093,Textile,19,Partnership,Small,Semi-Urban,11361000,2.36,21.27,1194800,0.11,26,100.0,4.72,2,78,22,56,Low
+M094,Textile,17,Proprietorship,Small,Semi-Urban,12088000,15.0,35.89,1233200,0.1,79,68.57,6.52,2,39,84,17,Moderate
+M095,Manufacturing,24,Pvt Ltd,Micro,Rural,6250000,12.65,6.84,382600,0.06,4,45.18,12.11,2,25,9,86,Moderate
+M096,Textile,19,Partnership,Small,Urban,18999000,12.95,7.11,43900,0.0,76,62.53,8.9,3,43,100,49,Moderate
+M097,IT Services,23,Proprietorship,Micro,Semi-Urban,4333000,11.39,20.49,378900,0.09,6,70.25,8.09,2,20,74,61,Moderate
+M098,Retail,5,Partnership,Medium,Semi-Urban,15466000,-4.36,21.58,587200,0.04,157,80.85,5.91,2,23,12,64,Low
+M099,Retail,21,Partnership,Micro,Urban,5451000,7.37,20.8,368200,0.07,19,35.3,10.47,2,46,80,55,Moderate
+M100,Manufacturing,23,Proprietorship,Micro,Rural,1235000,13.11,20.66,177400,0.14,17,98.78,4.13,2,12,52,11,Moderate
+M101,Food Processing,9,Proprietorship,Micro,Rural,3871000,14.2,16.52,231700,0.06,7,65.68,10.99,2,20,80,45,Moderate
+M102,Manufacturing,12,Partnership,Medium,Semi-Urban,43831000,8.73,41.66,5000000,0.11,126,55.39,29.67,4,94,87,82,Moderate
+M103,Food Processing,21,Partnership,Small,Rural,19938000,27.83,5.96,563900,0.03,70,100.0,15.42,3,34,79,90,Moderate
+M104,Retail,1,Pvt Ltd,Small,Rural,5395000,4.18,10.77,544200,0.1,20,28.93,5.09,2,11,82,88,Low
+M105,Manufacturing,1,Partnership,Micro,Semi-Urban,2567000,22.09,17.46,376200,0.15,9,93.99,3.69,1,33,42,56,Moderate
+M106,IT Services,15,Pvt Ltd,Small,Rural,7857000,17.51,3.12,120100,0.02,51,100.0,6.29,2,29,6,15,Moderate
+M107,Textile,2,Partnership,Micro,Semi-Urban,4462000,6.23,17.11,5600,0.0,7,78.47,3.1,2,55,88,27,Moderate
+M108,Food Processing,22,Partnership,Medium,Semi-Urban,50000000,37.75,44.61,3251900,0.07,121,100.0,17.0,5,55,78,58,High
+M109,Textile,16,Pvt Ltd,Micro,Semi-Urban,297000,0.09,18.24,4100,0.01,3,47.08,15.69,1,75,49,12,Low
+M110,Textile,25,Proprietorship,Micro,Rural,6060000,22.14,21.5,680300,0.11,9,98.65,6.64,2,95,5,41,High
+M111,Manufacturing,8,Proprietorship,Micro,Urban,3813000,22.6,6.14,523100,0.14,12,64.44,6.83,1,77,52,26,Moderate
+M112,Textile,13,Proprietorship,Micro,Rural,3948000,5.91,12.6,257000,0.07,2,80.73,10.16,2,56,100,25,Moderate
+M113,IT Services,21,Pvt Ltd,Small,Rural,6092000,26.88,15.44,236400,0.04,77,97.27,10.7,2,91,32,10,Moderate
+M114,Textile,1,Partnership,Micro,Urban,3368000,10.02,15.47,219500,0.07,17,99.83,1.67,1,72,42,4,Moderate
+M115,Manufacturing,16,Partnership,Small,Rural,12784000,16.92,33.35,1387300,0.11,31,93.76,21.62,2,12,78,20,High
+M116,IT Services,7,Proprietorship,Micro,Urban,3567000,15.15,24.27,4800,0.0,12,46.17,2.98,2,42,84,20,High
+M117,Retail,5,Proprietorship,Small,Urban,4947000,11.43,7.85,437400,0.09,33,100.0,14.29,1,89,45,47,Moderate
+M118,Textile,22,Proprietorship,Micro,Semi-Urban,4201000,20.76,21.28,386500,0.09,4,72.53,16.04,2,38,34,54,High
+M119,Manufacturing,23,Proprietorship,Micro,Urban,6376000,20.94,24.23,609900,0.1,14,97.96,14.43,2,9,98,19,High
+M120,Retail,3,Partnership,Small,Rural,8826000,-4.09,31.14,320400,0.04,52,78.97,11.27,2,82,74,49,Low
+M121,Retail,12,Proprietorship,Micro,Rural,5592000,25.92,34.9,598900,0.11,16,47.64,1.79,2,85,16,38,High
+M122,Food Processing,16,Proprietorship,Micro,Semi-Urban,2496000,-4.25,8.32,34200,0.01,17,50.93,5.18,2,18,8,20,Low
+M123,IT Services,19,Pvt Ltd,Medium,Urban,20370000,25.57,13.95,608900,0.03,139,75.4,15.37,2,72,64,17,Moderate
+M124,Textile,5,Proprietorship,Medium,Urban,24601000,27.19,10.33,3238000,0.13,85,96.94,12.26,3,41,41,67,Moderate
+M125,Manufacturing,22,Partnership,Micro,Semi-Urban,3638000,1.65,16.36,403100,0.11,4,47.41,20.97,2,75,28,71,Low
+M126,Food Processing,25,Pvt Ltd,Micro,Rural,4834000,8.65,23.61,10000,0.0,12,69.02,5.11,2,31,91,26,Moderate
+M127,IT Services,14,Proprietorship,Small,Semi-Urban,21217000,4.33,32.1,790500,0.04,66,59.49,9.82,3,50,25,30,Low
+M128,Food Processing,5,Partnership,Micro,Urban,2205000,10.18,17.66,70900,0.03,17,86.42,3.72,2,86,73,90,Moderate
+M129,IT Services,15,Pvt Ltd,Micro,Semi-Urban,2009000,9.22,15.18,81600,0.04,4,58.39,4.61,2,49,28,29,Moderate
+M130,IT Services,17,Pvt Ltd,Micro,Semi-Urban,4059000,20.43,20.3,150700,0.04,7,28.34,9.33,2,70,79,25,High
+M131,Textile,14,Proprietorship,Small,Rural,17168000,27.84,13.06,161000,0.01,72,42.85,17.4,3,55,85,100,Moderate
+M132,IT Services,20,Pvt Ltd,Small,Urban,12945000,28.01,41.46,891100,0.07,70,32.08,14.72,2,41,11,92,High
+M133,Food Processing,5,Partnership,Micro,Rural,4250000,7.04,2.75,467100,0.11,18,62.26,17.73,2,66,54,48,Moderate
+M134,IT Services,12,Proprietorship,Micro,Semi-Urban,2556000,10.3,20.33,232600,0.09,5,29.87,22.44,2,17,15,50,Moderate
+M135,Textile,16,Partnership,Micro,Rural,4896000,-4.07,39.19,494200,0.1,16,31.81,18.37,2,41,90,25,Low
+M136,Textile,16,Pvt Ltd,Small,Urban,21849000,7.43,22.42,266000,0.01,62,100.0,6.72,3,40,100,26,Moderate
+M137,Food Processing,21,Partnership,Micro,Semi-Urban,3466000,22.18,16.77,494700,0.14,4,91.68,14.32,2,72,44,60,Moderate
+M138,Retail,7,Proprietorship,Micro,Rural,139000,28.16,14.43,17500,0.13,4,56.17,2.34,2,94,44,9,Moderate
+M139,Retail,4,Partnership,Small,Urban,14891000,2.02,19.16,1798300,0.12,18,100.0,5.87,3,100,42,57,Low
+M140,IT Services,1,Proprietorship,Micro,Rural,1918000,6.36,32.09,236800,0.12,6,21.02,10.71,2,46,73,95,Moderate
+M141,Manufacturing,5,Proprietorship,Small,Semi-Urban,14653000,14.07,0.0,2050100,0.14,41,77.27,8.22,2,38,47,100,Moderate
+M142,IT Services,23,Proprietorship,Micro,Urban,4476000,15.5,34.21,365400,0.08,5,71.75,1.89,2,48,30,27,High
+M143,Food Processing,10,Proprietorship,Micro,Urban,2244000,4.24,4.18,67400,0.03,12,57.78,2.12,2,86,44,64,Low
+M144,Food Processing,22,Proprietorship,Micro,Semi-Urban,2905000,16.69,15.89,268800,0.09,3,53.31,0.84,2,23,11,49,Moderate
+M145,Food Processing,5,Proprietorship,Small,Urban,5886000,8.18,14.86,655900,0.11,45,59.66,25.08,2,100,79,92,Moderate
+M146,Food Processing,4,Partnership,Medium,Semi-Urban,50000000,19.86,33.89,5000000,0.1,197,81.2,15.25,5,79,41,69,High
+M147,Food Processing,2,Proprietorship,Small,Urban,11989000,19.36,4.4,937700,0.08,39,85.1,5.92,2,100,73,10,Moderate
+M148,Textile,20,Proprietorship,Micro,Semi-Urban,569000,12.13,22.71,5800,0.01,12,31.07,5.51,1,84,18,16,Moderate
+M149,Retail,10,Pvt Ltd,Small,Urban,4153000,8.28,39.05,231200,0.06,38,38.07,5.62,2,84,26,38,Moderate
+M150,Food Processing,19,Partnership,Micro,Rural,4144000,11.55,5.17,572300,0.14,3,36.69,25.48,2,35,66,34,Moderate
+M151,Manufacturing,1,Partnership,Micro,Rural,3173000,11.6,20.51,278200,0.09,6,42.7,1.33,2,3,100,81,Moderate
+M152,Manufacturing,24,Proprietorship,Medium,Rural,45574000,15.59,20.49,3680100,0.08,65,87.54,20.85,4,79,100,100,High
+M153,Manufacturing,5,Proprietorship,Micro,Semi-Urban,2079000,9.72,22.65,83800,0.04,13,29.99,11.99,2,31,24,31,Moderate
+M154,Manufacturing,13,Proprietorship,Micro,Urban,5006000,28.77,19.17,276700,0.06,19,92.19,28.3,2,8,21,49,Moderate
+M155,Textile,4,Proprietorship,Micro,Rural,2770000,18.03,12.11,372000,0.13,5,45.27,10.48,2,52,88,11,Moderate
+M156,Manufacturing,16,Proprietorship,Micro,Urban,2918000,9.49,23.44,291700,0.1,18,34.57,17.12,2,42,46,92,Moderate
+M157,Food Processing,24,Proprietorship,Micro,Urban,291000,18.99,36.08,34400,0.12,11,74.14,0.92,2,63,13,93,High
+M158,IT Services,16,Proprietorship,Small,Urban,9585000,10.18,17.99,653200,0.07,29,28.35,7.72,2,70,93,100,Moderate
+M159,Manufacturing,23,Proprietorship,Micro,Semi-Urban,2505000,24.11,25.67,236800,0.09,15,70.93,5.4,2,14,83,88,High
+M160,Textile,2,Partnership,Medium,Rural,23215000,19.4,9.7,864900,0.04,111,88.82,28.68,3,100,100,36,Moderate
+M161,Textile,17,Proprietorship,Small,Semi-Urban,17149000,13.66,11.85,1814700,0.11,58,46.75,6.76,2,34,100,18,Moderate
+M162,Manufacturing,20,Proprietorship,Micro,Semi-Urban,3366000,17.0,23.37,215900,0.06,19,25.17,2.62,2,47,87,60,High
+M163,IT Services,24,Partnership,Micro,Urban,3965000,-3.09,33.61,263200,0.07,19,51.24,5.14,2,52,8,94,Low
+M164,Manufacturing,12,Partnership,Micro,Rural,4402000,1.42,22.41,428700,0.1,12,30.28,1.84,1,85,13,21,Low
+M165,Textile,18,Proprietorship,Small,Semi-Urban,17298000,2.81,18.31,2429400,0.14,64,38.96,7.18,2,25,70,15,Low
+M166,Retail,3,Pvt Ltd,Micro,Semi-Urban,3749000,14.01,18.72,36000,0.01,6,42.37,34.67,1,46,56,83,Moderate
+M167,Food Processing,1,Partnership,Small,Urban,7596000,30.52,6.99,939700,0.12,18,47.83,7.83,2,69,51,13,Moderate
+M168,Textile,1,Proprietorship,Micro,Rural,192000,34.32,24.06,8400,0.04,10,62.43,10.01,2,21,39,41,High
+M169,Manufacturing,19,Pvt Ltd,Small,Semi-Urban,5399000,19.23,27.88,359500,0.07,69,77.23,14.53,2,67,47,72,High
+M170,Food Processing,11,Pvt Ltd,Micro,Urban,155000,17.01,13.48,500,0.0,2,67.43,4.58,1,92,56,23,Moderate
+M171,Manufacturing,5,Proprietorship,Micro,Urban,3469000,-5.0,13.97,156600,0.05,8,33.74,2.6,1,100,2,11,Low
+M172,Manufacturing,12,Proprietorship,Medium,Semi-Urban,39596000,12.9,28.57,2985300,0.08,58,55.93,14.18,4,38,57,100,Moderate
+M173,Retail,3,Pvt Ltd,Small,Semi-Urban,14110000,6.36,16.44,118900,0.01,35,98.15,7.96,2,36,63,74,Moderate
+M174,Food Processing,1,Partnership,Micro,Urban,4698000,6.52,18.25,346100,0.07,16,67.23,11.48,1,35,75,100,Moderate
+M175,Food Processing,1,Proprietorship,Medium,Rural,42650000,17.14,47.52,5000000,0.12,99,100.0,17.87,4,78,51,70,High
+M176,Retail,8,Proprietorship,Micro,Urban,5128000,8.08,16.53,81100,0.02,13,52.53,1.57,2,28,58,10,Moderate
+M177,Textile,10,Proprietorship,Medium,Semi-Urban,50000000,0.21,24.42,5000000,0.1,54,97.15,22.41,5,65,100,100,Low
+M178,Manufacturing,11,Partnership,Small,Rural,18303000,22.39,15.17,1124700,0.06,66,72.1,30.91,2,100,59,67,Moderate
+M179,IT Services,12,Partnership,Micro,Semi-Urban,2838000,1.71,25.98,278900,0.1,18,47.05,17.53,1,94,4,23,Low
+M180,Manufacturing,13,Proprietorship,Micro,Semi-Urban,1570000,14.62,16.48,61300,0.04,15,58.4,17.87,2,6,46,79,Moderate
+M181,Manufacturing,12,Partnership,Micro,Urban,1711000,32.99,11.82,40900,0.02,15,61.09,16.32,1,35,30,21,Moderate
+M182,Textile,14,Partnership,Small,Urban,22734000,6.43,35.75,547200,0.02,19,48.75,10.71,2,60,100,45,Moderate
+M183,Manufacturing,2,Proprietorship,Small,Rural,16976000,-5.0,35.57,179500,0.01,61,54.66,19.56,3,39,25,23,Low
+M184,Retail,19,Proprietorship,Micro,Semi-Urban,3367000,9.66,12.64,93800,0.03,17,85.13,2.52,2,65,67,42,Moderate
+M185,Retail,18,Partnership,Micro,Rural,1976000,23.31,0.0,196900,0.1,2,94.3,11.28,2,65,6,43,Moderate
+M186,Food Processing,3,Pvt Ltd,Small,Urban,13708000,33.76,30.8,1812900,0.13,37,56.41,14.34,2,97,55,62,High
+M187,IT Services,23,Partnership,Medium,Urban,41330000,6.31,19.42,5000000,0.12,91,67.69,12.65,4,100,88,100,Moderate
+M188,Manufacturing,17,Partnership,Small,Urban,18924000,19.98,29.67,1944800,0.1,54,46.17,21.16,2,71,44,100,High
+M189,Manufacturing,8,Proprietorship,Micro,Semi-Urban,2331000,7.7,0.0,38600,0.02,9,75.51,24.02,1,67,47,15,Moderate
+M190,Textile,10,Proprietorship,Micro,Urban,781000,11.04,27.06,33900,0.04,7,46.21,3.31,2,27,16,5,Moderate
+M191,Retail,2,Partnership,Micro,Rural,1011000,38.58,6.06,47000,0.05,4,99.51,17.0,2,60,31,2,Moderate
+M192,IT Services,19,Proprietorship,Medium,Semi-Urban,48211000,4.68,34.95,1807600,0.04,117,73.05,15.32,4,92,100,54,Low
+M193,Food Processing,9,Proprietorship,Micro,Rural,1096000,14.69,18.34,84700,0.08,14,52.07,9.45,2,14,30,66,Moderate
+M194,Retail,7,Proprietorship,Small,Urban,7391000,17.84,9.92,593700,0.08,67,72.34,8.83,2,30,95,78,Moderate
+M195,Food Processing,4,Proprietorship,Micro,Rural,3746000,23.44,14.65,200500,0.05,6,86.16,8.98,2,32,65,81,Moderate
+M196,Textile,21,Proprietorship,Small,Rural,12952000,15.04,27.43,687300,0.05,51,64.76,29.92,2,100,54,35,High
+M197,Textile,18,Proprietorship,Small,Rural,12731000,17.1,21.59,1582300,0.12,70,60.89,24.29,2,34,13,41,High
+M198,Manufacturing,13,Proprietorship,Small,Rural,15513000,10.55,26.93,1836600,0.12,73,100.0,20.0,2,42,62,61,Moderate
+M199,IT Services,11,Proprietorship,Micro,Rural,5454000,15.54,38.83,251800,0.05,5,23.83,4.8,2,41,80,10,High
+M200,Food Processing,24,Pvt Ltd,Micro,Semi-Urban,3181000,9.06,2.97,436000,0.14,12,93.32,25.2,2,69,29,63,Moderate
+M201,Retail,4,Partnership,Micro,Urban,4244000,18.88,35.0,606600,0.14,9,34.24,2.26,1,15,83,100,High
+M202,Textile,25,Partnership,Medium,Urban,31606000,13.35,25.35,1549100,0.05,179,100.0,28.66,3,100,50,62,Moderate
+M203,Manufacturing,21,Pvt Ltd,Medium,Rural,37270000,21.73,16.46,1981400,0.05,109,90.29,15.15,4,100,100,100,Moderate
+M204,Manufacturing,25,Partnership,Small,Semi-Urban,18172000,14.6,8.31,1378300,0.08,44,57.48,5.98,2,74,23,65,Moderate
+M205,Food Processing,4,Proprietorship,Small,Rural,8238000,24.56,17.73,1162900,0.14,25,94.46,13.51,2,74,93,19,Moderate
+M206,Textile,10,Partnership,Small,Semi-Urban,18896000,14.5,30.98,2483800,0.13,53,31.57,8.27,2,18,64,74,Moderate
+M207,IT Services,5,Partnership,Micro,Urban,4361000,-5.0,17.57,67100,0.02,18,40.51,4.06,2,37,33,33,Low
+M208,Textile,9,Partnership,Medium,Urban,47687000,32.25,42.65,2809200,0.06,95,92.05,17.96,5,100,64,43,High
+M209,Food Processing,24,Proprietorship,Micro,Semi-Urban,1568000,3.17,3.78,130200,0.08,15,48.93,1.09,1,9,44,64,Low
+M210,Food Processing,3,Proprietorship,Micro,Semi-Urban,1180000,5.63,18.09,89100,0.08,12,69.42,2.26,2,29,100,86,Moderate
+M211,Textile,17,Proprietorship,Small,Urban,19066000,9.08,9.27,554400,0.03,72,32.56,5.75,3,75,37,50,Moderate
+M212,Food Processing,3,Proprietorship,Micro,Semi-Urban,2190000,26.07,22.05,282100,0.13,17,30.47,6.51,1,27,11,40,High
+M213,Textile,16,Partnership,Micro,Urban,5025000,-5.0,27.85,510200,0.1,14,32.91,2.35,2,97,62,93,Low
+M214,Retail,4,Partnership,Small,Semi-Urban,16123000,40.0,17.0,2026400,0.13,45,44.12,16.29,3,27,61,94,Moderate
+M215,Textile,18,Proprietorship,Micro,Urban,2227000,22.9,0.0,286900,0.13,17,57.92,3.32,1,81,54,73,Moderate
+M216,Textile,17,Pvt Ltd,Small,Rural,17042000,16.95,23.38,1913000,0.11,15,89.66,33.83,2,66,80,39,High
+M217,Food Processing,7,Partnership,Micro,Urban,4254000,12.11,23.19,280300,0.07,4,94.76,21.74,2,78,30,94,Moderate
+M218,Food Processing,24,Proprietorship,Micro,Semi-Urban,1863000,15.13,22.39,170600,0.09,6,87.8,3.94,2,32,92,16,High
+M219,Manufacturing,23,Proprietorship,Micro,Urban,5271000,18.04,31.39,126800,0.02,11,38.64,16.83,2,56,47,67,High
+M220,Manufacturing,5,Proprietorship,Micro,Urban,2307000,18.8,7.73,233100,0.1,18,56.51,16.91,2,87,14,4,Moderate
+M221,Retail,12,Proprietorship,Small,Urban,4272000,18.22,25.63,114900,0.03,79,38.28,44.34,2,50,77,67,High
+M222,Manufacturing,17,Proprietorship,Micro,Semi-Urban,684000,12.98,30.04,71200,0.1,9,41.47,9.27,2,36,64,28,Moderate
+M223,Textile,23,Proprietorship,Small,Semi-Urban,6685000,11.08,1.53,230200,0.03,68,63.96,2.83,2,59,36,50,Moderate
+M224,Food Processing,13,Proprietorship,Micro,Urban,2675000,10.9,21.71,47200,0.02,15,26.88,11.17,1,74,64,36,Moderate
+M225,Manufacturing,23,Proprietorship,Small,Semi-Urban,21567000,13.49,17.26,534700,0.02,35,49.49,16.26,3,63,39,35,Moderate
+M226,Manufacturing,25,Pvt Ltd,Medium,Rural,16621000,25.98,20.49,5000,0.0,155,100.0,15.13,2,100,57,76,High
+M227,Retail,3,Proprietorship,Small,Rural,12017000,19.84,23.86,1295600,0.11,52,63.96,7.24,2,40,99,98,High
+M228,Retail,9,Partnership,Micro,Urban,4795000,-5.0,14.06,526800,0.11,18,58.25,21.04,2,51,17,99,Low
+M229,Textile,17,Proprietorship,Micro,Semi-Urban,1399000,18.76,11.5,108100,0.08,11,21.88,32.44,1,76,39,20,Moderate
+M230,Food Processing,17,Pvt Ltd,Micro,Urban,685000,14.04,18.45,16600,0.02,15,40.1,2.62,1,69,82,72,Moderate
+M231,Retail,20,Proprietorship,Small,Urban,16165000,14.38,10.34,202600,0.01,31,98.31,5.75,2,100,100,79,Moderate
+M232,Manufacturing,16,Proprietorship,Micro,Rural,3869000,8.71,7.89,11100,0.0,3,35.27,3.29,2,100,48,37,Moderate
+M233,Food Processing,25,Pvt Ltd,Micro,Urban,3997000,23.86,25.57,99400,0.02,19,55.38,18.34,2,46,53,5,High
+M234,Food Processing,22,Pvt Ltd,Small,Semi-Urban,15933000,24.01,9.68,2129100,0.13,31,30.02,16.04,3,25,69,82,Moderate
+M235,Manufacturing,13,Pvt Ltd,Micro,Semi-Urban,1429000,4.48,24.92,51800,0.04,13,58.99,10.5,2,4,94,95,Low
+M236,Retail,19,Proprietorship,Small,Semi-Urban,21915000,19.56,26.99,1164600,0.05,59,33.91,11.69,3,92,100,81,High
+M237,Manufacturing,17,Proprietorship,Micro,Semi-Urban,3628000,2.84,1.44,57300,0.02,19,87.53,9.67,1,90,19,46,Low
+M238,Food Processing,4,Partnership,Micro,Urban,2656000,-1.39,11.73,88600,0.03,7,87.4,4.44,1,24,45,54,Low
+M239,IT Services,12,Pvt Ltd,Small,Urban,6545000,6.76,31.23,509700,0.08,28,86.62,8.41,2,21,51,25,Moderate
+M240,IT Services,9,Partnership,Micro,Semi-Urban,852000,20.74,8.33,77700,0.09,16,43.07,15.97,2,6,79,75,Moderate
+M241,Textile,19,Partnership,Small,Urban,3879000,22.13,14.11,142800,0.04,29,89.08,40.89,1,85,63,77,Moderate
+M242,Manufacturing,12,Proprietorship,Micro,Urban,2381000,17.49,23.07,20600,0.01,4,64.7,27.63,2,33,67,16,High
+M243,Manufacturing,9,Pvt Ltd,Micro,Urban,2436000,19.62,26.3,142900,0.06,6,51.2,27.85,1,42,100,89,High
+M244,Textile,7,Proprietorship,Small,Urban,21529000,20.59,19.78,756300,0.04,27,82.04,11.58,3,69,24,44,Moderate
+M245,Textile,14,Proprietorship,Small,Urban,5473000,6.44,13.1,180200,0.03,45,23.99,7.93,2,88,26,100,Moderate
+M246,Textile,20,Proprietorship,Small,Urban,12184000,18.25,34.64,1754200,0.14,49,38.2,15.85,2,75,50,48,High
+M247,Food Processing,19,Partnership,Micro,Semi-Urban,895000,20.13,35.54,82700,0.09,13,79.81,25.76,2,62,35,18,High
+M248,Manufacturing,15,Proprietorship,Small,Semi-Urban,7633000,20.75,29.29,637600,0.08,20,43.74,3.79,2,24,8,41,High
+M249,Food Processing,16,Proprietorship,Micro,Rural,4350000,24.57,19.7,271300,0.06,12,70.21,4.9,2,55,12,47,Moderate
+M250,Textile,21,Partnership,Micro,Urban,3673000,19.65,10.63,236300,0.06,15,52.8,2.56,2,74,70,9,Moderate
+M251,Manufacturing,5,Proprietorship,Medium,Urban,30119000,20.33,15.71,2443700,0.08,154,100.0,18.49,3,100,100,83,Moderate
+M252,Food Processing,3,Partnership,Micro,Urban,507000,22.76,23.3,53000,0.1,11,96.4,3.77,2,20,51,60,High
+M253,Food Processing,12,Proprietorship,Medium,Semi-Urban,36455000,17.56,29.47,3839500,0.11,91,100.0,14.87,4,33,83,100,High
+M254,Textile,25,Partnership,Micro,Semi-Urban,5826000,4.09,33.16,150000,0.03,18,44.85,2.45,2,12,30,7,Low
+M255,Manufacturing,20,Partnership,Micro,Urban,1290000,10.55,24.74,96800,0.08,5,36.18,4.65,1,38,77,55,Moderate
+M256,Textile,21,Proprietorship,Small,Rural,3867000,5.15,3.72,239000,0.06,34,60.05,20.96,1,85,78,8,Moderate
+M257,Manufacturing,4,Proprietorship,Medium,Urban,28193000,9.75,34.15,3681400,0.13,76,36.34,11.09,3,26,81,93,Moderate
+M258,IT Services,21,Proprietorship,Small,Semi-Urban,4508000,11.26,8.9,427000,0.09,73,24.52,13.2,2,49,24,9,Moderate
+M259,Retail,23,Proprietorship,Small,Semi-Urban,20004000,7.26,18.15,1597800,0.08,78,75.42,15.91,3,50,25,100,Moderate
+M260,Retail,16,Pvt Ltd,Small,Rural,7679000,10.13,22.02,132900,0.02,32,65.87,22.18,2,12,12,76,Moderate
+M261,Retail,25,Proprietorship,Small,Semi-Urban,25073000,-2.94,42.96,2277800,0.09,18,100.0,8.92,3,67,79,71,Low
+M262,Textile,7,Pvt Ltd,Small,Rural,10032000,15.72,50.0,176400,0.02,31,41.71,40.96,2,34,90,52,High
+M263,IT Services,13,Proprietorship,Micro,Urban,1439000,12.22,24.33,72800,0.05,12,41.38,9.13,2,36,86,14,Moderate
+M264,Manufacturing,21,Partnership,Micro,Rural,3438000,4.36,16.83,73700,0.02,15,30.94,54.97,2,73,49,31,Low
+M265,Food Processing,10,Pvt Ltd,Micro,Urban,4942000,19.36,24.31,513000,0.1,6,96.1,25.7,2,56,82,90,High
+M266,Manufacturing,7,Partnership,Medium,Rural,45741000,28.69,36.02,1415100,0.03,59,100.0,16.22,4,53,100,100,High
+M267,Food Processing,14,Partnership,Medium,Semi-Urban,12521000,-2.09,17.28,736000,0.06,145,92.74,4.3,3,100,37,10,Low
+M268,Manufacturing,5,Proprietorship,Micro,Rural,1791000,4.64,36.28,240600,0.13,9,93.15,3.45,2,65,41,60,Low
+M269,IT Services,3,Proprietorship,Small,Semi-Urban,11009000,6.05,22.48,337400,0.03,77,68.1,10.77,2,86,100,81,Moderate
+M270,Food Processing,23,Pvt Ltd,Medium,Semi-Urban,28314000,7.12,28.63,2156700,0.08,109,71.92,10.36,4,33,56,85,Moderate
+M271,Textile,11,Pvt Ltd,Micro,Semi-Urban,5627000,21.18,25.76,353900,0.06,13,49.52,3.49,2,9,95,12,High
+M272,Manufacturing,11,Pvt Ltd,Small,Semi-Urban,14809000,12.42,25.16,40300,0.0,33,75.38,10.62,2,15,100,34,Moderate
+M273,Manufacturing,18,Proprietorship,Medium,Urban,50000000,17.35,36.39,5000000,0.1,173,84.34,15.34,4,63,100,67,High
+M274,Food Processing,15,Partnership,Micro,Urban,4343000,-5.0,12.67,45000,0.01,2,58.49,2.57,1,45,85,86,Low
+M275,Textile,12,Pvt Ltd,Small,Urban,16960000,21.05,15.79,1206500,0.07,46,100.0,10.44,3,100,88,60,Moderate
+M276,Textile,9,Proprietorship,Micro,Urban,437000,-0.34,7.06,36800,0.08,11,98.89,0.74,2,45,70,48,Low
+M277,IT Services,10,Proprietorship,Medium,Rural,15525000,15.07,25.48,1463400,0.09,78,92.36,9.68,2,42,43,100,High
+M278,Textile,12,Partnership,Medium,Urban,22509000,18.36,30.28,2325100,0.1,64,93.1,13.16,3,76,23,82,High
+M279,Textile,17,Partnership,Medium,Rural,12637000,27.61,25.09,480100,0.04,61,81.47,9.76,2,22,44,100,High
+M280,Textile,6,Pvt Ltd,Micro,Urban,3732000,-0.51,35.47,5600,0.0,17,35.31,21.42,2,64,69,48,Low
+M281,Retail,7,Proprietorship,Medium,Urban,23903000,-5.0,22.71,2593900,0.11,133,38.08,14.7,3,78,29,34,Low
+M282,IT Services,14,Pvt Ltd,Small,Rural,13054000,15.91,27.28,1048900,0.08,79,82.51,10.2,3,90,11,100,High
+M283,Manufacturing,13,Proprietorship,Micro,Semi-Urban,663000,30.09,7.19,83200,0.13,9,78.6,5.45,1,99,14,46,Moderate
+M284,Food Processing,8,Proprietorship,Small,Semi-Urban,4496000,25.09,15.0,553900,0.12,50,26.21,18.33,2,29,75,21,Moderate
+M285,Manufacturing,10,Proprietorship,Micro,Semi-Urban,4262000,14.76,25.78,539100,0.13,16,96.56,23.79,2,54,100,33,Moderate
+M286,IT Services,9,Pvt Ltd,Small,Semi-Urban,13900000,9.29,29.25,1011400,0.07,72,35.02,23.33,2,100,100,16,Moderate
+M287,Food Processing,18,Partnership,Micro,Urban,4083000,20.7,15.85,204300,0.05,16,45.09,12.38,2,82,52,50,Moderate
+M288,IT Services,2,Partnership,Micro,Rural,4094000,2.9,18.08,486100,0.12,16,76.02,2.67,2,52,90,88,Low
+M289,Textile,5,Proprietorship,Micro,Rural,4922000,17.53,3.78,333200,0.07,8,36.28,4.68,2,98,77,97,Moderate
+M290,Food Processing,5,Pvt Ltd,Small,Semi-Urban,17686000,19.87,17.95,486700,0.03,73,34.29,5.75,2,21,64,100,Moderate
+M291,Textile,6,Proprietorship,Micro,Urban,2205000,22.93,27.32,282800,0.13,18,47.66,27.33,1,94,58,14,High
+M292,Manufacturing,19,Pvt Ltd,Small,Semi-Urban,20908000,40.0,27.92,2767900,0.13,76,92.94,17.06,3,23,30,55,High
+M293,Manufacturing,8,Proprietorship,Micro,Urban,5440000,16.78,24.07,380500,0.07,9,56.07,15.31,2,59,98,7,High
+M294,Food Processing,16,Proprietorship,Micro,Urban,5534000,7.78,19.58,62800,0.01,19,75.27,5.36,2,93,39,90,Moderate
+M295,Food Processing,13,Partnership,Small,Urban,4619000,12.46,18.97,268700,0.06,42,68.89,20.03,2,30,48,39,Moderate
+M296,IT Services,1,Proprietorship,Small,Semi-Urban,8786000,-4.3,13.13,1059000,0.12,45,26.64,5.61,2,55,74,70,Low
+M297,IT Services,22,Partnership,Micro,Rural,3353000,5.57,25.63,453500,0.14,10,100.0,0.99,2,35,35,74,Moderate
+M298,Textile,20,Partnership,Small,Semi-Urban,18638000,10.88,25.92,568800,0.03,22,33.7,10.29,3,100,40,58,Moderate
+M299,Food Processing,17,Proprietorship,Medium,Semi-Urban,50000000,14.76,32.92,502300,0.01,129,100.0,23.46,4,100,100,72,Moderate
+M300,Manufacturing,7,Pvt Ltd,Small,Semi-Urban,12784000,15.55,15.28,1682400,0.13,29,71.09,10.32,2,82,12,100,Moderate

@@ -1,0 +1,6 @@
+Scheme_ID,Scheme_Name,Eligible_Sectors,Max_Subsidy_Amount,Target_Category,Location_Criteria,Impact_Factor_Revenue,Impact_Factor_Employment
+S001,PM Vishwakarma Yojana,"Manufacturing,Textile,Food Processing",75000,Micro,Rural,8.5,3
+S002,Credit Guarantee Fund Trust (CGTMSE),All,200000,Small,Any,15.0,6
+S003,MSME Champions Scheme,All,150000,All,Any,12.5,5
+S004,Technology Upgradation Fund Scheme (TUFS),"Manufacturing,Textile,IT Services",500000,Medium,Urban,22.0,10
+S005,Udyam Abhilasha,"Retail,Food Processing,Textile",50000,Micro,Rural,6.0,2
